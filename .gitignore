@@ -1,0 +1,17 @@
+node_modules/
+.next/
+.open-next/
+freebuff-sites-build/
+freebuff.wrangler.jsonc
+freebuff.open-next.config.ts
+out/
+dist/
+build/
+*.log
+.DS_Store
+.env
+.env.local
+.env.*.local
+.vercel
+.turbo
+next-env.d.ts
